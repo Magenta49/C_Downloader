@@ -1,1 +1,8 @@
-test
+# CN Clip Harvester (scaffold)
+Chinese tag-based clip harvester scaffold.
+
+## Commands
+python -m cnclip.cli crawl --config config.yaml
+python -m cnclip.cli pull  --config config.yaml
+python -m cnclip.cli dedupe --config config.yaml
+python -m cnclip.cli organize --config config.yaml
