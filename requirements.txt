@@ -1,0 +1,7 @@
+playwright
+yt-dlp
+opencv-python
+Pillow
+ImageHash
+pytesseract
+pyyaml
